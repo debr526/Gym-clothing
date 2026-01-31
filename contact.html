@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order from DAYANFIT</title>
+    <meta name="description" content="Order DAYANFIT gym clothing">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Order DAYANFIT Products</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="contact.html">Order</a>
+    </nav>
+</header>
+
+<main>
+
+<section>
+    <h2>Order Form</h2>
+
+    <form>
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="product">Select Product:</label><br>
+        <select id="product" name="product">
+            <option>Gym T-Shirt</option>
+            <option>Training Shorts</option>
+            <option>Gym Hoodie</option>
+            <option>Training Shoes</option>
+            <option>Gym Cap</option>
+        </select><br><br>
+
+        <label for="color">Color:</label><br>
+        <select id="color" name="color">
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+            <option>Navy</option>
+            <option>Red</option>
+        </select><br><br>
+
+        <label for="size">Size:</label><br>
+        <select id="size" name="size">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select><br><br>
+
+        <div id="shoe-size-container" style="display:none">
+            <label for="shoe-size">Shoe Size (EU):</label><br>
+            <select id="shoe-size" name="shoe-size">
+                <option>36</option>
+                <option>37</option>
+                <option>38</option>
+                <option>39</option>
+                <option>40</option>
+                <option>41</option>
+                <option>42</option>
+                <option>43</option>
+                <option>44</option>
+                <option>45</option>
+                <option>46</option>
+            </select><br><br>
+        </div>
+
+        <label for="note">Additional Notes:</label><br>
+        <textarea id="note" name="note" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="Submit Order">
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>Contact: dayanfit@gmail.com</p>
+    <p>&copy; 2026 DAYANFIT</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
